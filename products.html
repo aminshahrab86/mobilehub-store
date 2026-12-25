@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محصولات | موبایل‌هاب</title><link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="site-header">
+ <div class="container header-inner">
+  <a class="logo" href="index.html">موبایل‌<span>هاب</span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="باز کردن منو">☰</button>
+  <nav id="main-nav">
+   <a href="index.html">خانه</a><a href="products.html">محصولات</a>
+   <a href="cart.html">سبد خرید <span class="cart-count" id="cart-count">0</span></a>
+   <a href="orders.html">سفارش‌های من</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="container section"><div class="breadcrumb"><a href="index.html">خانه</a> / محصولات</div>
+<div class="section-heading"><div><span class="eyebrow">فروشگاه موبایل‌هاب</span><h1>همه محصولات</h1></div></div>
+<div class="filters"><input id="search" type="search" placeholder="جستجوی نام گوشی...">
+<select id="category-filter"><option value="all">همه برندها</option><option value="apple">اپل</option><option value="samsung">سامسونگ</option><option value="xiaomi">شیائومی</option></select></div>
+<p id="no-results" class="empty-message" hidden>محصولی پیدا نشد.</p>
+<div class="product-grid" id="products-grid">
+    <article class="product-card" data-id="samsung-a07" data-name="Samsung Galaxy A07" data-price="61000000" data-category="samsung">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=700" alt="تصویر Samsung Galaxy A07"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>سامسونگ</small><h3>Samsung Galaxy A07</h3>
+        <p>128 گیگابایت | 6 گیگابایت</p>
+        <div class="price-line"><strong>61,000,000 تومان</strong><del>68,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="samsung-a07">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="samsung-a07">جزئیات</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-id="samsung-a56" data-name="Samsung Galaxy A56" data-price="148000000" data-category="samsung">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700" alt="تصویر Samsung Galaxy A56"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>سامسونگ</small><h3>Samsung Galaxy A56</h3>
+        <p>256 گیگابایت | 8 گیگابایت</p>
+        <div class="price-line"><strong>148,000,000 تومان</strong><del>158,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="samsung-a56">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="samsung-a56">جزئیات</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-id="samsung-s26" data-name="Samsung Galaxy S26 Ultra" data-price="447000000" data-category="samsung">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=700" alt="تصویر Samsung Galaxy S26 Ultra"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>سامسونگ</small><h3>Samsung Galaxy S26 Ultra</h3>
+        <p>256 گیگابایت | 12 گیگابایت</p>
+        <div class="price-line"><strong>447,000,000 تومان</strong><del>465,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="samsung-s26">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="samsung-s26">جزئیات</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-id="xiaomi-redmi-15c" data-name="Xiaomi Redmi 15C" data-price="61600000" data-category="xiaomi">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=700" alt="تصویر Xiaomi Redmi 15C"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>شیائومی</small><h3>Xiaomi Redmi 15C</h3>
+        <p>256 گیگابایت | 8 گیگابایت</p>
+        <div class="price-line"><strong>61,600,000 تومان</strong><del>65,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="xiaomi-redmi-15c">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="xiaomi-redmi-15c">جزئیات</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-id="xiaomi-note15" data-name="Xiaomi Redmi Note 15" data-price="85800000" data-category="xiaomi">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=700" alt="تصویر Xiaomi Redmi Note 15"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>شیائومی</small><h3>Xiaomi Redmi Note 15</h3>
+        <p>256 گیگابایت | 8 گیگابایت</p>
+        <div class="price-line"><strong>85,800,000 تومان</strong><del>92,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="xiaomi-note15">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="xiaomi-note15">جزئیات</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-id="xiaomi-poco-x8" data-name="Xiaomi Poco X8 Pro" data-price="180000000" data-category="xiaomi">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=700" alt="تصویر Xiaomi Poco X8 Pro"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>شیائومی</small><h3>Xiaomi Poco X8 Pro</h3>
+        <p>512 گیگابایت | 12 گیگابایت</p>
+        <div class="price-line"><strong>180,000,000 تومان</strong><del>189,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="xiaomi-poco-x8">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="xiaomi-poco-x8">جزئیات</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-id="iphone-17" data-name="Apple iPhone 17" data-price="387199000" data-category="apple">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1603891128711-11b4b03bb138?w=700" alt="تصویر Apple iPhone 17"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>اپل</small><h3>Apple iPhone 17</h3>
+        <p>256 گیگابایت | —</p>
+        <div class="price-line"><strong>387,199,000 تومان</strong><del>405,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="iphone-17">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="iphone-17">جزئیات</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-id="iphone-17-pro-max" data-name="Apple iPhone 17 Pro Max" data-price="590000000" data-category="apple">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=700" alt="تصویر Apple iPhone 17 Pro Max"><span class="discount">ویژه</span></div>
+      <div class="product-info">
+        <small>اپل</small><h3>Apple iPhone 17 Pro Max</h3>
+        <p>256 گیگابایت | —</p>
+        <div class="price-line"><strong>590,000,000 تومان</strong><del>615,000,000 تومان</del></div>
+        <div class="card-actions">
+          <button class="add-to-cart" type="button" data-id="iphone-17-pro-max">افزودن به سبد</button>
+          <button class="details-button" type="button" data-id="iphone-17-pro-max">جزئیات</button>
+        </div>
+      </div>
+    </article></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner">
+ <div><h3>موبایل‌هاب</h3><p>فروشگاه ساده و آنلاین گوشی‌های هوشمند</p></div>
+ <div><a href="products.html">مشاهده محصولات</a><a href="cart.html">سبد خرید</a></div>
+ <p class="copyright">© 405521423 موبایل‌هاب | نام دانشجو: امین شهرآبادی | شماره دانشجویی: ............</p>
+</div></footer>
+</body></html>
